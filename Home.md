@@ -2,6 +2,8 @@ This wiki, for now, is the technical documentation for **developers of DF Design
 
 For getting started with development see the [README](https://github.com/deepmipt/dialog_flow_designer).
 
-For information the project structure see [TODO].
+For information the project structure see [Project Structure](https://github.com/deepmipt/dialog_flow_designer/wiki/Project-Structure).
+
+For immediate next steps see [Next Steps and Advice](https://github.com/deepmipt/dialog_flow_designer/wiki/Next-Steps-and-Advice).
 
 For detailed information about the state of the project see [Current State of DF Designer](https://github.com/deepmipt/dialog_flow_designer/wiki/Current-State-of-DF-Designer).
