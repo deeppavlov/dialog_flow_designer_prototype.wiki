@@ -1,6 +1,6 @@
 This wiki, for now, is the technical documentation for **developers of DF Designer**. Perhaps later on, it will be converted to a user manual.
 
-For getting started with development see the [README](https://github.com/deepmipt/dialog_flow_designer).
+For getting started with development see the [README](https://github.com/deepmipt/dialog_flow_designer#development).
 
 For information the project structure see [Project Structure](https://github.com/deepmipt/dialog_flow_designer/wiki/Project-Structure).
 
